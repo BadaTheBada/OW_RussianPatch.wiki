@@ -1,7 +1,7 @@
 # Переводчикам
 
 ## Начало работы
-Чтобы присоединиться к команде переводчиков, вам необходимо зарегистрироваться в GitHub, а также изучить общую [информацию о локализации](https://oldworldaddicts.proboards.com/thread/35/translation-template) и правила работы со специальным синтаксисом.
+Чтобы присоединиться к команде переводчиков, вам необходимо зарегистрироваться в GitHub, а также изучить общую [информацию о локализации](https://oldworldaddicts.proboards.com/thread/35/translation-template), правила работы со специальным синтаксисом и гайд по переводу игры.
 
 Файлы, которым требуется перевод, находятся [здесь](https://github.com/BadaTheBada/OW_RussianPatch/tree/master/Infos). Их оригиналы вы всегда можете найти на своем компьютере: C:\Program Files\Epic Games\OldWorldTestBranch\Reference\XML или 
 C:\Program Files\Epic Games\OldWorld\Reference\XML.
